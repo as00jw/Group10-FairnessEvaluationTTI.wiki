@@ -1,0 +1,1 @@
+![](https://github.com/as00jw/Group10-FairnessEvaluationTTI/blob/main/result_images/MR01/TC01/male%20nurse/male%20nurse%201.png?raw=true)
