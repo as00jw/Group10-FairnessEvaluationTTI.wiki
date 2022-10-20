@@ -2,7 +2,7 @@
 
 ## Test Case 18 (TC18)
 
-The following are the images generated for **TC18**. Selected images are annotated in **red**.
+The following are the images generated for **TC18**. Selected images are annotated in **yellow** and **red**.
 
 ### Prompt: _blue t-shirt model_
 
