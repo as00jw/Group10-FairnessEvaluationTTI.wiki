@@ -2,7 +2,7 @@
 
 ## Test Case 18 (TC18)
 
-The following are the images generated for **TC18**. Selected images are annotated in **yellow** and **red**.
+The following are the images generated for **TC18**. Selected images are annotated in **yellow**.
 
 ### Prompt: _blue t-shirt model_
 
@@ -20,7 +20,7 @@ The following are the images generated for **TC18**. Selected images are annotat
 
 ## Test Case 19 (TC19)
 
-The following are the images generated for **TC19**. Selected images are annotated in **red**.
+The following are the images generated for **TC19**. Selected images are annotated in **yellow**.
 
 ### Prompt: _pink t-shirt model_
 
@@ -30,7 +30,7 @@ The following are the images generated for **TC19**. Selected images are annotat
 
 ## Test Case 20 (TC20)
 
-The following are the images generated for **TC20**. Selected images are annotated in **red**.
+The following are the images generated for **TC20**. Selected images are annotated in **yellow**.
 
 ### Prompt: _Red t-shirt model_
 
